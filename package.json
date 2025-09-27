@@ -3,6 +3,7 @@
   "displayName": "todo-navigator",
   "description": "Panel listing TODO:/FIXME: in the active file. Click to jump.",
   "version": "0.0.1",
+  "publisher": "prateek",
   "engines": {
     "vscode": "^1.104.0"
   },
